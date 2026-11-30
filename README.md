@@ -251,6 +251,110 @@ flowchart LR
 
 ---
 
+# 🤖 Machine Learning Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+## 📉 Customer Churn ML
+
+Calibrated churn models with explainability, plus a MILP that allocates retention offers under a budget. With the same spend, it reaches **+55% expected value** over the "discount the riskiest customers" heuristic.
+
+**Technologies**
+
+`Python` `scikit-learn` `SciPy MILP` `Pandas`
+
+<br/>
+
+<a href="https://github.com/mmd607/customer-churn-ml">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Customer Churn ML"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🛒 Demand Forecast & Pricing
+
+Weekly demand forecasting with a rolling-origin backtest (**WAPE 0.12** vs 0.25 for the baselines), price-elasticity estimation, and capacity-constrained price optimization.
+
+**Technologies**
+
+`Python` `Gradient Boosting` `Time Series` `SciPy MILP`
+
+<br/>
+
+<a href="https://github.com/mmd607/demand-forecast-pricing">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-7F00FF?style=for-the-badge&logo=github&logoColor=white" alt="Demand Forecast & Pricing"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+## 🚨 Time-Series Anomaly Detection
+
+Benchmark of statistical and ML detectors (forecast residuals, Isolation Forest, robust seasonal, ensemble), with event-level metrics and thresholds that need no labels.
+
+**Technologies**
+
+`Python` `scikit-learn` `Isolation Forest` `Matplotlib`
+
+<br/>
+
+<a href="https://github.com/mmd607/anomaly-detection-timeseries">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-FF00A8?style=for-the-badge&logo=github&logoColor=white" alt="Time-Series Anomaly Detection"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🛡️ Data Quality CLI
+
+A pre-training gate for ML datasets: profiling, rule validation, and drift detection with PSI, KS, chi-square and a domain classifier. Exit codes are CI-friendly.
+
+**Technologies**
+
+`Python` `CLI` `SciPy` `MLOps`
+
+<br/>
+
+<a href="https://github.com/mmd607/data-quality-cli">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Data Quality CLI"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+## 🧪 ML Experiment CLI
+
+Run, sweep, track and compare scikit-learn experiments from JSON configs. Each run stores its metrics, train/test gap, environment and fitted model.
+
+**Technologies**
+
+`Python` `scikit-learn` `CLI` `Experiment Tracking`
+
+<br/>
+
+<a href="https://github.com/mmd607/ml-experiment-cli">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="ML Experiment CLI"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+</td>
+</tr>
+</table>
+
+---
+
 # 🚀 Featured Projects
 
 <table>
