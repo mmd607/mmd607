@@ -251,6 +251,110 @@ flowchart LR
 
 ---
 
+# ⚡ Advanced ML Systems
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+## 🛰️ ML Serving Platform
+
+Production-style model serving with FastAPI: a versioned registry with stages and checksums, strict schema validation, shadow and canary rollouts, PSI drift detection, Prometheus metrics, and a Docker image. Handles **15k rows/s** with 4 workers.
+
+**Technologies**
+
+`FastAPI` `Pydantic` `Docker` `Prometheus` `MLOps`
+
+<br/>
+
+<a href="https://github.com/mmd607/ml-serving-platform">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="ML Serving Platform"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+## 📈 Deep Forecasting Benchmark
+
+Global probabilistic forecasters in PyTorch (N-BEATS-style MLP, LSTM, TCN, patch Transformer, quantile ensemble) compared with ETS. They cut error by **28%** and keep their 80% intervals calibrated.
+
+**Technologies**
+
+`PyTorch` `CUDA` `Time Series` `Quantile Regression`
+
+<br/>
+
+<a href="https://github.com/mmd607/deep-forecasting-benchmark">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-7F00FF?style=for-the-badge&logo=github&logoColor=white" alt="Deep Forecasting Benchmark"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+## 🎯 Two-Tower Recommender
+
+Popularity, ItemKNN and implicit ALS against a two-tower retrieval model with logQ correction and ID dropout, ranked over the full catalog. It covers **2.8× more of the catalog** and is the only model that can recommend cold-start items.
+
+**Technologies**
+
+`PyTorch` `Recommender Systems` `Matrix Factorization` `Retrieval`
+
+<br/>
+
+<a href="https://github.com/mmd607/recsys-two-tower">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-FF00A8?style=for-the-badge&logo=github&logoColor=white" alt="Two-Tower Recommender"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🤖 RL Inventory Control
+
+PPO written from scratch in PyTorch for inventory control with lost sales, lead times and fixed order costs. It comes within **0.3%** of a tuned seasonal (s,S) heuristic and is **9% cheaper** than a classic (s,S) policy.
+
+**Technologies**
+
+`Reinforcement Learning` `PPO` `PyTorch` `Operations Research`
+
+<br/>
+
+<a href="https://github.com/mmd607/rl-inventory-control">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="RL Inventory Control"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+## 🏦 Credit Risk Scorecard
+
+A probability-of-default model built the way regulated lenders build one: WoE scorecard and monotone XGBoost, out-of-time validation, calibration, a profit-based cutoff (**+27% profit**), a fairness audit, TreeSHAP reason codes and an auto-generated model card.
+
+**Technologies**
+
+`XGBoost` `Scorecards` `Fairness` `Explainability`
+
+<br/>
+
+<a href="https://github.com/mmd607/credit-risk-scorecard">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Credit Risk Scorecard"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+</td>
+</tr>
+</table>
+
+---
+
 # 🤖 Machine Learning Projects
 
 <table>
