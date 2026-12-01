@@ -251,6 +251,110 @@ flowchart LR
 
 ---
 
+# 🔬 Research-Grade ML
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+## 🕸️ GNN Fraud-Ring Detection
+
+GCN, GraphSAGE and GAT written from scratch in PyTorch (no PyG) to find organised fraud rings that hide behind camouflage edges. Uses the label trick, leakage-safe stacking and multi-seed evaluation. Adding the graph lifts PR-AUC **5×**.
+
+**Technologies**
+
+`PyTorch` `Graph Neural Networks` `XGBoost` `Fraud Detection`
+
+<br/>
+
+<a href="https://github.com/mmd607/gnn-fraud-detection">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="GNN Fraud-Ring Detection"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🔍 Visual Inspection AI
+
+U-Net defect segmentation compared with a **self-supervised** U-Net trained only on synthetic anomalies. With **zero labels** it nearly matches the supervised model (AUROC 0.996 vs 0.999) and still catches **81%** of a defect type it never saw.
+
+**Technologies**
+
+`PyTorch` `U-Net` `Anomaly Detection` `Computer Vision`
+
+<br/>
+
+<a href="https://github.com/mmd607/visual-inspection-ai">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-7F00FF?style=for-the-badge&logo=github&logoColor=white" alt="Visual Inspection AI"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+## 🎯 Causal Uplift Modeling
+
+S/T/X/DR meta-learners for heterogeneous treatment effects, Qini evaluation, and a doubly robust ATE that corrects a **2.2× confounding bias**. Uplift targeting earns **2.5× the profit** of sending every customer a coupon.
+
+**Technologies**
+
+`Causal Inference` `Uplift` `scikit-learn` `Experimentation`
+
+<br/>
+
+<a href="https://github.com/mmd607/causal-uplift-modeling">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-FF00A8?style=for-the-badge&logo=github&logoColor=white" alt="Causal Uplift Modeling"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+## 📣 Bayesian Marketing Mix
+
+A Bayesian MMM with adstock and saturation, sampled by an **HMC written from scratch** (dual averaging, mass-matrix adaptation, R-hat/ESS). Every 90% credible interval covers the true value, and budget optimization reports P(better).
+
+**Technologies**
+
+`Bayesian Statistics` `HMC` `PyTorch` `Marketing Analytics`
+
+<br/>
+
+<a href="https://github.com/mmd607/bayesian-marketing-mix">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Bayesian Marketing Mix"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+## ⚙️ AutoML HPO Engine
+
+Hyperparameter optimization from scratch: GP Bayesian optimization (Matern-5/2, expected improvement), TPE, Hyperband and BOHB-lite. Benchmarked on functions with known optima and on real model tuning.
+
+**Technologies**
+
+`Bayesian Optimization` `Gaussian Processes` `Hyperband` `AutoML`
+
+<br/>
+
+<a href="https://github.com/mmd607/automl-hpo-engine">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="AutoML HPO Engine"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+</td>
+</tr>
+</table>
+
+---
+
 # ⚡ Advanced ML Systems
 
 <table>
