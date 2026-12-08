@@ -251,6 +251,110 @@ flowchart LR
 
 ---
 
+# 🚀 Frontier ML from Scratch
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+## 🧬 Mini LLM Lab
+
+A modern GPT (RoPE, RMSNorm, SwiGLU, KV cache) trained on a synthetic language whose **true entropy is known**, so every loss has a floor. The largest model closes **98.6%** of the gap to it; also scaling laws, position-encoding extrapolation and LoRA vs full fine-tuning.
+
+**Technologies**
+
+`PyTorch` `Transformers` `Scaling Laws` `LoRA`
+
+<br/>
+
+<a href="https://github.com/mmd607/mini-llm-lab">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Mini LLM Lab"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🎨 Diffusion Models
+
+Class-conditional diffusion from scratch: U-Net, cosine schedule, DDPM and DDIM samplers, classifier-free guidance. DDIM with 250 steps lands within **2 FD** of the real-vs-real floor; a VAE with the same budget scores **689**. Includes a memorisation check.
+
+**Technologies**
+
+`PyTorch` `Diffusion` `Generative Models` `U-Net`
+
+<br/>
+
+<a href="https://github.com/mmd607/diffusion-models">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-7F00FF?style=for-the-badge&logo=github&logoColor=white" alt="Diffusion Models"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+## 🧭 Vector Search Engine
+
+IVF, HNSW, product quantisation and LSH written in numpy and benchmarked against exact search on 100k vectors. IVF is **4.7× faster at 94% recall**; PQ compresses **17×**, and re-ranking restores **0.989** recall.
+
+**Technologies**
+
+`ANN Search` `HNSW` `Product Quantization` `RAG`
+
+<br/>
+
+<a href="https://github.com/mmd607/vector-search-engine">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Vector Search Engine"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🔒 Private Federated Learning
+
+FedAvg, FedProx and SCAFFOLD under non-IID clients, plus DP-SGD with an RDP accountant and a membership-inference attack. Federation lifts isolated clients from **20% to 81%**; DP at ε = 8 costs **3.7 points**.
+
+**Technologies**
+
+`Federated Learning` `Differential Privacy` `DP-SGD` `PyTorch`
+
+<br/>
+
+<a href="https://github.com/mmd607/private-federated-learning">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-7F00FF?style=for-the-badge&logo=github&logoColor=white" alt="Private Federated Learning"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+## 📏 Conformal UQ
+
+Split, CQR, CV+, jackknife+, weighted, APS/RAPS/Mondrian and adaptive conformal inference, scored by **exact conditional coverage** on tasks where p(y|x) is known. ACI holds **0.900** coverage on drifting streams where static calibration drops to **0.74**.
+
+**Technologies**
+
+`Conformal Prediction` `Uncertainty` `Calibration` `scikit-learn`
+
+<br/>
+
+<a href="https://github.com/mmd607/conformal-uq">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Conformal UQ"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+</td>
+</tr>
+</table>
+
+---
+
 # 🔬 Research-Grade ML
 
 <table>
