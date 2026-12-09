@@ -251,6 +251,110 @@ flowchart LR
 
 ---
 
+# 🧪 Deep Learning Internals & Alignment
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+## ⚙️ Autodiff Framework
+
+A deep-learning framework on numpy alone: reverse-mode autograd with **higher-order gradients**, conv, attention, batch norm and AdamW. Trains in lockstep with PyTorch: losses agree to **10⁻¹³** over 300 steps on a transformer, and every gradient matches finite differences.
+
+**Technologies**
+
+`NumPy` `Autograd` `Deep Learning Internals` `PyTorch Parity`
+
+<br/>
+
+<a href="https://github.com/mmd607/autodiff-framework">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Autodiff Framework"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🗜️ Model Compression Lab
+
+Quantisation-aware training (LSQ, down to 2 bits), magnitude and structured pruning, BN folding and knowledge distillation, measured on accuracy, size and CPU latency. The full pipeline makes a CNN **43× smaller** for 1.9 points of accuracy.
+
+**Technologies**
+
+`PyTorch` `Quantization` `Pruning` `Knowledge Distillation`
+
+<br/>
+
+<a href="https://github.com/mmd607/model-compression-lab">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Model Compression Lab"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+## 🎯 RLHF & DPO Lab
+
+Reward modelling, best-of-N, PPO with a KL penalty, DPO and IPO built from scratch, on a task where the **true reward is known**. Shows reward over-optimisation happen, and how much the KL penalty and the reward model's quality decide.
+
+**Technologies**
+
+`PyTorch` `RLHF` `PPO` `DPO`
+
+<br/>
+
+<a href="https://github.com/mmd607/rlhf-dpo-lab">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="RLHF & DPO Lab"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🌊 PINN PDE Solver
+
+Physics-informed neural networks for Burgers, Helmholtz, Poisson and Allen-Cahn, checked against exact or spectral references. Adam→L-BFGS, adaptive sampling, gradient balancing, hard BCs and Fourier features cut errors by up to **80×**, plus an inverse problem.
+
+**Technologies**
+
+`PyTorch` `PINNs` `Scientific ML` `PDEs`
+
+<br/>
+
+<a href="https://github.com/mmd607/pinn-pde-solver">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="PINN PDE Solver"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+## 🔭 Self-Supervised Learning
+
+SimCLR, BYOL, SimSiam, VICReg, Barlow Twins and a ViT masked autoencoder from scratch, under one protocol. VICReg reaches **92.1%** linear-probe accuracy without labels; ablations show what breaks when each key ingredient (predictor, variance term, colour jitter) is removed.
+
+**Technologies**
+
+`PyTorch` `Self-Supervised` `Contrastive Learning` `ViT`
+
+<br/>
+
+<a href="https://github.com/mmd607/self-supervised-learning">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Self-Supervised Learning"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+</td>
+</tr>
+</table>
+
+---
+
 # 🚀 Frontier ML from Scratch
 
 <table>
