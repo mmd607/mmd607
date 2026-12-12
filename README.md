@@ -251,6 +251,110 @@ flowchart LR
 
 ---
 
+# 🏗️ ML Systems from Scratch
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+## 🔀 MoE LLM Lab
+
+Mixture-of-experts transformers from scratch: top-k, expert-choice and loss-free routers, capacity limits and load balancing, scored against an **exact loss floor**. The best MoE reaches **0.037** excess loss against **0.101** for the dense model with the same compute. The study also shows that capacity-limited routers leak information from the future.
+
+**Technologies**
+
+`PyTorch` `Mixture of Experts` `Transformers` `Load Balancing`
+
+<br/>
+
+<a href="https://github.com/mmd607/moe-llm-lab">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="MoE LLM Lab"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🕸️ Graph Transformers
+
+Message passing (GCN, GIN, GAT) against graph transformers and GPS on three tasks with exact answers: over-squashing, receptive field and 1-WL expressivity. Random-walk encodings take CSL graphs from **10% (chance) to 100%**, where every message-passing network stays blind.
+
+**Technologies**
+
+`PyTorch` `GNNs` `Graph Transformers` `Positional Encodings`
+
+<br/>
+
+<a href="https://github.com/mmd607/graph-transformers">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Graph Transformers"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+## 🌊 Normalizing Flows
+
+RealNVP, Glow, MAF, neural spline flows, FFJORD and flow matching, scored by **exact KL divergence** against densities with known likelihood. Splines come within **0.005 nats** of perfect. Hutchinson trace estimation makes FFJORD training **13× cheaper**.
+
+**Technologies**
+
+`PyTorch` `Normalizing Flows` `Neural ODEs` `Flow Matching`
+
+<br/>
+
+<a href="https://github.com/mmd607/normalizing-flows">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Normalizing Flows"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+## 📋 Tabular Foundation Model
+
+A TabPFN-style transformer pre-trained only on synthetic tables, which then classifies a new table in one forward pass with **no training**. It beats random forests and gradient boosting on every in-prior table size (**0.874 vs 0.846** at 512 rows), and the README shows where it fails out of prior.
+
+**Technologies**
+
+`PyTorch` `Meta-Learning` `In-Context Learning` `Tabular ML`
+
+<br/>
+
+<a href="https://github.com/mmd607/tabular-foundation-model">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Tabular Foundation Model"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+## 🚀 LLM Inference Engine
+
+A serving engine from scratch: KV cache, PagedAttention-style memory with prefix sharing, continuous batching, exact speculative sampling and int8 KV, each checked token-for-token against naive decoding. Paging saves **57%** of KV memory. Continuous batching cuts time to first token from **3.8 s to 0.03 s**, and speculative decoding runs up to **2.5× faster**.
+
+**Technologies**
+
+`PyTorch` `LLM Serving` `KV Cache` `Speculative Decoding`
+
+<br/>
+
+<a href="https://github.com/mmd607/llm-inference-engine">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="LLM Inference Engine"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+</td>
+</tr>
+</table>
+
+---
+
 # 🧪 Deep Learning Internals & Alignment
 
 <table>
