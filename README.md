@@ -251,6 +251,73 @@ flowchart LR
 
 ---
 
+# ⚗️ Scientific ML
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+## 🌊 Neural Operators
+
+FNO, DeepONet and U-Net surrogates for Burgers, Darcy and Navier–Stokes, scored on exactly solved PDEs. The FNO reaches **0.33%** relative error on Burgers and keeps its accuracy **zero-shot on finer grids**, where the U-Net degrades 9–26×. A one-step FNO rolled out autoregressively beats direct prediction (**0.012 vs 0.168**).
+
+**Technologies**
+
+`PyTorch` `Fourier Neural Operator` `DeepONet` `PDEs`
+
+<br/>
+
+<a href="https://github.com/mmd607/neural-operators">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Neural Operators"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+## ⚛️ Equivariant GNN
+
+EGNN against GNN, MLP and MLP + augmentation on simulated charged n-body systems and Lennard-Jones clusters, with exact equivariance tests. **EGNN with 300 examples beats every other model with 3,000**, reaching **0.0070** MSE (paper: 0.0071). Size generalisation is reported as a negative result.
+
+**Technologies**
+
+`PyTorch` `E(n) Equivariance` `Graph Neural Networks` `Molecular Dynamics`
+
+<br/>
+
+<a href="https://github.com/mmd607/equivariant-gnn">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Equivariant GNN"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+## 🎥 NeRF from Scratch
+
+NeRF, positional-encoding and view-direction ablations, and an Instant-NGP hash grid in pure PyTorch, scored against an **exact ray tracer** (images and depth). The hash grid reaches **24.9 dB** on 100 views, but collapses with 10, where NeRF already reaches **17.8 dB**. Includes a dead-ReLU density bug found and fixed.
+
+**Technologies**
+
+`PyTorch` `NeRF` `Instant-NGP` `Volume Rendering`
+
+<br/>
+
+<a href="https://github.com/mmd607/nerf-from-scratch">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="NeRF from Scratch"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+</td>
+</tr>
+</table>
+
+---
+
 # 🏗️ ML Systems from Scratch
 
 <table>
