@@ -251,6 +251,73 @@ flowchart LR
 
 ---
 
+# 🤝 Multi-Agent Systems
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+## 🧩 Multi-Agent Task Allocation
+
+The theory of dividing work between agents: Hungarian method, Bertsekas auction (provable (n+m)ε bound, **exact on integer data**), Contract Net, CBBA with the full consensus table, and the coverage game. Marginal-contribution pay makes an **exact potential game** (PoS = 1, Vetta PoA ≥ ½). In this game, log-linear learning finds the optimum **2× as often as best response**.
+
+**Technologies**
+
+`Python` `Auction Algorithms` `Game Theory` `Distributed Consensus`
+
+<br/>
+
+<a href="https://github.com/mmd607/multi-agent-task-allocation">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Multi-Agent Task Allocation"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🎭 Role-Prompted Agents
+
+One small transformer, trained from scratch, becomes a **planner, solver and verifier** depending on its role prompt. It is compared with separate specialists, direct answers and chain of thought. On the same 0.8M parameters, direct answers reach **~30%** and the role-split team **100%**. Beyond the training lengths, the team keeps working while **chain of thought collapses to 7%**.
+
+**Technologies**
+
+`PyTorch` `Transformers` `Task Decomposition` `Prompt Roles`
+
+<br/>
+
+<a href="https://github.com/mmd607/role-prompted-agents">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Role-Prompted Agents"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+## 🐺 Cooperative MARL
+
+Independent Q-learning, VDN, QMIX, weighted QMIX and hysteretic learners on climbing, penalty and predator–prey games. It shows **relative overgeneralisation** and why monotonic mixers can't escape it. Learned VDN matches its **ANOVA closed form in 498/498 games**. Only OW-QMIX solves every seed at penalty −2.
+
+**Technologies**
+
+`PyTorch` `MARL` `QMIX` `Value Decomposition`
+
+<br/>
+
+<a href="https://github.com/mmd607/cooperative-marl">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Cooperative MARL"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+</td>
+</tr>
+</table>
+
+---
+
 # ⚗️ Scientific ML
 
 <table>
