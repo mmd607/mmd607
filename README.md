@@ -251,6 +251,73 @@ flowchart LR
 
 ---
 
+# 🎮 Reinforcement Learning
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+## 🕹️ Continuous-Control RL
+
+PPO, SAC and TD3 from scratch, scored against **exact optima**: a Riccati solution for LQR and converged dynamic programming for pendulum swing-up. SAC gets within **8 of the DP optimum (−149 vs −141)** with 33× less experience than PPO. PPO wins LQR (**+9%** over optimal). A single critic overestimates on every seed (**+14 to +19**), and twin critics remove the bias.
+
+**Technologies**
+
+`PyTorch` `SAC` `TD3` `PPO` `Optimal Control`
+
+<br/>
+
+<a href="https://github.com/mmd607/continuous-control-rl">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Continuous-Control RL"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+## 📼 Offline RL Lab
+
+BC, DQN, BCQ, CQL and IQL on fixed datasets from a stochastic gridworld, with **every policy and every critic error computed exactly**. On noise-free expert data, unconstrained DQN overestimates by **+85** and scores 36, while the constrained methods score 100. It also covers where conservatism hurts and what CQL's α really does to Q.
+
+**Technologies**
+
+`PyTorch` `Offline RL` `CQL` `IQL` `BCQ`
+
+<br/>
+
+<a href="https://github.com/mmd607/offline-rl-lab">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Offline RL Lab"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+## 🧭 Model-Based RL
+
+PETS-style CEM planning with single, ensemble and probabilistic-ensemble dynamics models against model-free SAC. Planning with a learned model needs **6–13× less experience**. Model error compounds **~250× over 30 steps**. The most accurate model was not the fastest learner, and the ensembles are measurably under-confident.
+
+**Technologies**
+
+`PyTorch` `PETS` `Model-Predictive Control` `Ensembles`
+
+<br/>
+
+<a href="https://github.com/mmd607/model-based-rl">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Model-Based RL"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+</td>
+</tr>
+</table>
+
+---
+
 # 🤝 Multi-Agent Systems
 
 <table>
