@@ -251,6 +251,73 @@ flowchart LR
 
 ---
 
+# 🔍 Trustworthy ML
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+## 🔬 Mechanistic Interpretability
+
+A transformer that groks modular addition, reverse-engineered and **tested by editing it**: removing 3–5 of 56 frequencies drops accuracy from **100% to chance**, and keeping only those leaves 100%. Sparse autoencoders are scored against known features, where the best reconstructions (**98–100%** of variance) can recover **almost none** of the real ones.
+
+**Technologies**
+
+`PyTorch` `Transformers` `Grokking` `Sparse Autoencoders`
+
+<br/>
+
+<a href="https://github.com/mmd607/mechanistic-interpretability">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Mechanistic Interpretability"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🛡️ Adversarial Robustness
+
+Attacks, adversarial and certified training, CROWN and randomized smoothing, checked against **exact MILP verification**. TRADES resists every attack tried on **94%** of images yet none can be proven; certified training **proves 82%**. Scaling an undefended network's outputs fakes robustness: **97% instead of 16%**.
+
+**Technologies**
+
+`PyTorch` `PGD` `TRADES` `CROWN` `MILP`
+
+<br/>
+
+<a href="https://github.com/mmd607/adversarial-robustness">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Adversarial Robustness"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+## 🎲 Bayesian Inference Engine
+
+HMC, NUTS, variational inference, Laplace and Gaussian processes in NumPy, scored against **exact posteriors**. NUTS is up to **230×** more efficient than a random walk, and 90% intervals cover **91%** with NUTS but only **73%** with mean-field VI over 2,000 data sets.
+
+**Technologies**
+
+`NumPy` `MCMC` `NUTS` `Variational Inference` `Gaussian Processes`
+
+<br/>
+
+<a href="https://github.com/mmd607/bayesian-inference-engine">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Bayesian Inference Engine"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+</td>
+</tr>
+</table>
+
+---
+
 # 🎮 Reinforcement Learning
 
 <table>
