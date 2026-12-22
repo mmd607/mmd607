@@ -312,6 +312,43 @@ HMC, NUTS, variational inference, Laplace and Gaussian processes in NumPy, score
 
 <td width="50%" valign="top">
 
+## 🕸️ Causal Discovery
+
+PC, greedy and exact search, NOTEARS and LiNGAM on data from **known** graphs. Rescaling the columns, which changes nothing causal, takes NOTEARS from **1.9 to 28.7** errors: the usual benchmark leaks the answer. Exact search shows that greedy search fails by getting stuck, not because of its score.
+
+**Technologies**
+
+`NumPy` `SciPy` `Causal Inference` `NOTEARS` `LiNGAM`
+
+<br/>
+
+<a href="https://github.com/mmd607/causal-discovery">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Causal Discovery"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+## 🧾 Data Attribution
+
+Influence functions, TracIn, TRAK, Data Shapley and unlearning, scored against **actually retraining the model**. Influence matches single deletions (**r = 0.997**) but underestimates deleting the most helpful 20% almost **5×**. For neural networks, similarity search scores 0.11 and TRAK **0.51**.
+
+**Technologies**
+
+`PyTorch` `Influence Functions` `TRAK` `Data Shapley` `Unlearning`
+
+<br/>
+
+<a href="https://github.com/mmd607/data-attribution">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Data Attribution"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
 </td>
 </tr>
 </table>
