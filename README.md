@@ -251,6 +251,73 @@ flowchart LR
 
 ---
 
+# 👁️ Visual Speech & Faces
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+## 👄 Lip Reading Panel
+
+Reads English from lip movement alone, names the topic and **learns from your own videos**. Learning from two other people cuts wrong words for an unseen speaker from **56.5% to 7.7%** on fixed-vocabulary sentences. With a mouth only 14 px wide it drops from **81% to 26%**.
+
+**Technologies**
+
+`PyTorch` `Conformer` `MediaPipe` `Fine-Tuning` `Streamlit`
+
+<br/>
+
+<a href="https://github.com/mmd607/lip-reading">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Lip Reading Panel"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🗣️ Who Is Speaking?
+
+Matches mouths with a voice. Among three people all moving their lips, one second of sound finds the right one **98%** of the time (chance 33%). **Three lip measurements** per frame do as well as the features of a 250 M parameter lip reader.
+
+**Technologies**
+
+`PyTorch` `Contrastive Learning` `Audio-Visual` `Streamlit`
+
+<br/>
+
+<a href="https://github.com/mmd607/who-is-speaking">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Who Is Speaking"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+## 🔭 Far-Face Enhancement
+
+Video super-resolution for far-away mouths, judged by a **lip reader** and not only by eye. Several frames improve the picture by up to **2.1 dB**, yet **no more words** are read at any distance: sharper is not the same as more informative.
+
+**Technologies**
+
+`PyTorch` `Super-Resolution` `3D CNN` `OpenCV`
+
+<br/>
+
+<a href="https://github.com/mmd607/far-face-enhance">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00C6FF?style=for-the-badge&logo=github&logoColor=white" alt="Far-Face Enhancement"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+</td>
+</tr>
+</table>
+
+---
+
 # 🔍 Trustworthy ML
 
 <table>
