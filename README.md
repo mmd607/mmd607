@@ -47,7 +47,7 @@ I work primarily with **Python** and the modern machine-learning ecosystem, with
 
 # ⭐ Selected Work
 
-Eight projects to start with. Each repository has the code, the measured results and what they do not show.
+Sixteen projects to start with. Each repository has the code, the measured results and what they do not show.
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Project | Question | Main result |
 |---|---|---|---|
@@ -59,6 +59,19 @@ Eight projects to start with. Each repository has the code, the measured results
 | <img src="https://raw.githubusercontent.com/mmd607/llm-inference-engine/main/docs/logo.svg" width="64" alt=""> | [**LLM Inference Engine**](https://github.com/mmd607/llm-inference-engine) | What makes serving a language model fast? | At 2 requests/s, continuous batching cuts time to first token from **3.8 s to 0.03 s** |
 | <img src="https://raw.githubusercontent.com/mmd607/cv-project-builder/main/docs/logo.svg" width="64" alt=""> | [**CV Project Builder**](https://github.com/mmd607/cv-project-builder) | Can a coding agent build a sound vision project from a topic and a dataset? | A skill with tested templates for five tasks; on 605 unseen X-rays the fracture classifier reached AUROC **0.88** (not for diagnosis) |
 | <img src="https://raw.githubusercontent.com/mmd607/media-automation-builder/main/docs/logo.svg" width="64" alt=""> | [**Media Automation Builder**](https://github.com/mmd607/media-automation-builder) | Can one list become a whole batch of consistent posters and videos? | One run turned **6 rows into 24** designed images and videos, without an image-generation model |
+
+### Built from scratch, measured
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Project | Question | Main result |
+|---|---|---|---|
+| <img src="https://raw.githubusercontent.com/mmd607/diffusion-models/main/docs/logo.svg" width="64" alt=""> | [**Diffusion Models**](https://github.com/mmd607/diffusion-models) | How many steps does a diffusion model need, and does guidance help? | 250 DDIM steps reach a Fréchet distance of **5.67**; real images score 3.50, a VAE 689 |
+| <img src="https://raw.githubusercontent.com/mmd607/nerf-from-scratch/main/docs/logo.svg" width="64" alt=""> | [**Neural Radiance Fields**](https://github.com/mmd607/nerf-from-scratch) | How good is a learned 3D scene when the true one is known exactly? | Hash grid **24.93 dB** with 100 views; with 10 views a plain NeRF wins, **17.84 to 9.97 dB** |
+| <img src="https://raw.githubusercontent.com/mmd607/rlhf-dpo-lab/main/docs/logo.svg" width="64" alt=""> | [**RLHF & DPO Lab**](https://github.com/mmd607/rlhf-dpo-lab) | What happens when a model optimises a learned reward too hard? | Without a KL penalty the true reward falls from **0.59 to 0.13** while the score keeps rising |
+| <img src="https://raw.githubusercontent.com/mmd607/conformal-uq/main/docs/logo.svg" width="64" alt=""> | [**Conformal Prediction**](https://github.com/mmd607/conformal-uq) | Does a 90% guarantee hold for the hard inputs too? | Split conformal: 90% on average, **60%** on the hardest inputs; adaptive scores **84–87%** |
+| <img src="https://raw.githubusercontent.com/mmd607/vector-search-engine/main/docs/logo.svg" width="64" alt=""> | [**Vector Search Engine**](https://github.com/mmd607/vector-search-engine) | How little work can finding a nearest neighbour take? | HNSW finds **96%** of neighbours with **0.4%** of the distance computations |
+| <img src="https://raw.githubusercontent.com/mmd607/private-federated-learning/main/docs/logo.svg" width="64" alt=""> | [**Private Federated Learning**](https://github.com/mmd607/private-federated-learning) | What do federation and privacy cost? | Clients reach 20% alone and **81%** together; privacy at ε = 8 costs **3.7 points** |
+| <img src="https://raw.githubusercontent.com/mmd607/autodiff-framework/main/docs/logo.svg" width="64" alt=""> | [**Autodiff Framework**](https://github.com/mmd607/autodiff-framework) | Can about 900 lines of NumPy train like PyTorch? | Same loss curve to **machine precision** over 300 steps, for an MLP, a CNN and a transformer |
+| <img src="https://raw.githubusercontent.com/mmd607/visual-inspection-ai/main/docs/logo.svg" width="64" alt=""> | [**Visual Inspection AI**](https://github.com/mmd607/visual-inspection-ai) | Can defects be found without a single label? | AUROC **0.996** without labels, 0.999 with 300; unseen cracks **81% against 30%** (synthetic images) |
 
 ---
 
