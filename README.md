@@ -49,7 +49,7 @@ I work primarily with **Python** and the modern machine-learning ecosystem, with
 
 Eight projects to start with. Each repository has the code, the measured results and what they do not show.
 
-| | Project | Question | Main result |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Project | Question | Main result |
 |---|---|---|---|
 | <img src="https://raw.githubusercontent.com/mmd607/lip-reading/main/docs/logo.svg" width="64" alt=""> | [**Lip Reading Panel**](https://github.com/mmd607/lip-reading) | Can a lip reader learn from other people's videos and still work from far away? | Wrong words for one unseen speaker fell from **56.5% to 7.7%** (fixed-vocabulary sentences) |
 | <img src="https://raw.githubusercontent.com/mmd607/who-is-speaking/main/docs/logo.svg" width="64" alt=""> | [**Who Is Speaking?**](https://github.com/mmd607/who-is-speaking) | Several mouths move and one voice is heard: whose is it? | **98%** correct among 3 talking faces with 1 s of sound; chance is 33% |
