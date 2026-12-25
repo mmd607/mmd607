@@ -47,16 +47,18 @@ I work primarily with **Python** and the modern machine-learning ecosystem, with
 
 # ⭐ Selected Work
 
-Six projects to start with. Each repository has the code, the measured results and what they do not show.
+Eight projects to start with. Each repository has the code, the measured results and what they do not show.
 
-| Project | Question | Main result |
-|---|---|---|
-| [**Lip Reading Panel**](https://github.com/mmd607/lip-reading) | Can a lip reader learn from other people's videos and still work from far away? | Wrong words for one unseen speaker fell from **56.5% to 7.7%** (fixed-vocabulary sentences) |
-| [**Who Is Speaking?**](https://github.com/mmd607/who-is-speaking) | Several mouths move and one voice is heard: whose is it? | **98%** correct among 3 talking faces with 1 s of sound; chance is 33% |
-| [**Mechanistic Interpretability**](https://github.com/mmd607/mechanistic-interpretability) | Which algorithm does a small transformer learn for modular addition? | It adds with a few waves: removing 3–5 of 56 frequencies drops accuracy from **100% to about 1%** |
-| [**Adversarial Robustness**](https://github.com/mmd607/adversarial-robustness) | How far is "no attack succeeded" from "no attack can succeed"? | TRADES resists the strongest attack on **94%** of images, yet **0%** can be proven; certified training proves **82%** |
-| [**Causal Discovery**](https://github.com/mmd607/causal-discovery) | How much of a method's success comes from the benchmark itself? | Standardising the data raises NOTEARS' graph error from **1.9 to 28.7** |
-| [**LLM Inference Engine**](https://github.com/mmd607/llm-inference-engine) | What makes serving a language model fast? | At 2 requests/s, continuous batching cuts time to first token from **3.8 s to 0.03 s** |
+| | Project | Question | Main result |
+|---|---|---|---|
+| <img src="https://raw.githubusercontent.com/mmd607/lip-reading/main/docs/logo.svg" width="64" alt=""> | [**Lip Reading Panel**](https://github.com/mmd607/lip-reading) | Can a lip reader learn from other people's videos and still work from far away? | Wrong words for one unseen speaker fell from **56.5% to 7.7%** (fixed-vocabulary sentences) |
+| <img src="https://raw.githubusercontent.com/mmd607/who-is-speaking/main/docs/logo.svg" width="64" alt=""> | [**Who Is Speaking?**](https://github.com/mmd607/who-is-speaking) | Several mouths move and one voice is heard: whose is it? | **98%** correct among 3 talking faces with 1 s of sound; chance is 33% |
+| <img src="https://raw.githubusercontent.com/mmd607/mechanistic-interpretability/main/docs/logo.svg" width="64" alt=""> | [**Mechanistic Interpretability**](https://github.com/mmd607/mechanistic-interpretability) | Which algorithm does a small transformer learn for modular addition? | It adds with a few waves: removing 3–5 of 56 frequencies drops accuracy from **100% to about 1%** |
+| <img src="https://raw.githubusercontent.com/mmd607/adversarial-robustness/main/docs/logo.svg" width="64" alt=""> | [**Adversarial Robustness**](https://github.com/mmd607/adversarial-robustness) | How far is "no attack succeeded" from "no attack can succeed"? | TRADES resists the strongest attack on **94%** of images, yet **0%** can be proven; certified training proves **82%** |
+| <img src="https://raw.githubusercontent.com/mmd607/causal-discovery/main/docs/logo.svg" width="64" alt=""> | [**Causal Discovery**](https://github.com/mmd607/causal-discovery) | How much of a method's success comes from the benchmark itself? | Standardising the data raises NOTEARS' graph error from **1.9 to 28.7** |
+| <img src="https://raw.githubusercontent.com/mmd607/llm-inference-engine/main/docs/logo.svg" width="64" alt=""> | [**LLM Inference Engine**](https://github.com/mmd607/llm-inference-engine) | What makes serving a language model fast? | At 2 requests/s, continuous batching cuts time to first token from **3.8 s to 0.03 s** |
+| <img src="https://raw.githubusercontent.com/mmd607/cv-project-builder/main/docs/logo.svg" width="64" alt=""> | [**CV Project Builder**](https://github.com/mmd607/cv-project-builder) | Can a coding agent build a sound vision project from a topic and a dataset? | A skill with tested templates for five tasks; on 605 unseen X-rays the fracture classifier reached AUROC **0.88** (not for diagnosis) |
+| <img src="https://raw.githubusercontent.com/mmd607/media-automation-builder/main/docs/logo.svg" width="64" alt=""> | [**Media Automation Builder**](https://github.com/mmd607/media-automation-builder) | Can one list become a whole batch of consistent posters and videos? | One run turned **6 rows into 24** designed images and videos, without an image-generation model |
 
 ---
 
